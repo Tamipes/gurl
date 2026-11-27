@@ -408,7 +408,7 @@ impl DB {
         let output_string = String::from_utf8(output.stdout)
             .expect("Failed to parse `niks3 pins list` output to rust String(utf-8)");
         let mut outputs: Vec<deriv::Deriv> = Vec::new();
-        for line in output_string.lines().skip(2) {
+        for line in output_string.lines().skip(1) {
             let mut niks3_list_split = line.split_whitespace();
 
             let niks3_name = niks3_list_split.next().unwrap().to_string();
